@@ -17,18 +17,17 @@
 
         <nav>
             <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="#">About Us</a></li>
-                <li><a href="#">Services</a></li>
-                <li><a href="#">Team</a></li>
-                <li><a href="#">Contact</a></li>
+                <li>Home</li>
+                <li>About Us</li>
+                <li>Services</li>
+                <li>Team</li>
+                <li>Contact</li>
             </ul>
         </nav>
 
-        <form action="#" method="Get">
-        <type input="search" name="search" placeholder="search"></type>
-        <button type="submit">search</button>
-        </form>
+        <div class="topnav">
+            <input type="text" placeholder="search..">
+        </div>
     </div>
 
     <div class="banner">
@@ -57,6 +56,7 @@
 
     <section>
         <div class="wrapper">
+            <div class="container">
         <h2>Our Services</h2>
 
         <article>
@@ -121,8 +121,9 @@
 
             <article>
                 <img src="images/john.jpg" alt="Jonathan">
-                <h5>John Doe</h5>
+                <h2>John Doe</h2>
                 <h5>CEO And Co-Owner</h5>
+                <hr>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Suscipit necessitatibus, vel sed id, assumenda nulla maxime et porro dolore odio illo praesentium dignissimos doloribus temporibus minus reiciendis? Explicabo, pariatur maxime?</p>
             </article>
 
@@ -130,8 +131,9 @@
 
             <article>
                 <img src="images/bob.jpg" alt="Bobert">
-                <h5>Bob Rite</h5>
+                <h2>Bob Rite</h2>
                 <h5>CEO And Co-Owner</h5>
+                <hr>
                 <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi quod repellat, corrupti vitae reprehenderit distinctio, dolore ullam consectetur natus reiciendis sequi velit numquam optio quasi odit fugit omnis amet animi!</p>
             </article>
     </section>
@@ -139,25 +141,26 @@
     <!--Connect with Us-->
     <section>
         <div class="wrapper">
+            <form action="#" form="post">
             <h2>Contact With Us</h2>
             <h3>Send Us A message</h3>
 
             <!--Full Name-->
 
             <div>
-            <label for="YourFullName">Full Name: </label>
+            <label for="YourFullName">Full Name: </label><br>
             <input type="Text" id="Full Name" Name="Full Name">
             </div>
 
             <!--Email-->
             <div>
-            <label for="YourEmail">Email: </label>
+            <label for="YourEmail">Email: </label><br>
             <input type="Email" id="Email" Name="Email">
             </div>
 
             <!--Message-->
              <div>
-            <label for="YourMessage">Message: </label>
+            <label for="YourMessage">Message: </label><br>
             <input type="Message" id="Message" Name="Message">
             </div>
 
@@ -169,10 +172,9 @@
             <table>
                 <thead>
                     <tr>
-                    </tr>
-                    <tr>
                     <th>Days</th>
                     <th>Hours</th>
+                    </tr>
                     </tr>
                 </thead>
                 <tbody>
@@ -194,7 +196,7 @@
             <!--Copyright-->
             <footer>
                 <p>© Copyright Three Star Media, 2020</p>
-                <p>All images are taken from Unsplash</p>
+                <p>All images are taken from <a href="https://unsplash.com/">Unsplash</a></p>
             </footer>
     </section>
   </header>
