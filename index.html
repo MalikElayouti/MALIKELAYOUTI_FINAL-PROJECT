@@ -18,20 +18,23 @@
         <nav>
             <ul>
                 <li>Home</li>
+
                 <li>About Us</li>
+
                 <li>Services</li>
+
                 <li>Team</li>
+
                 <li>Contact</li>
             </ul>
         </nav>
 
         <div class="topnav">
-            <input type="text" placeholder="search..">
+            <input type="text" placeholder="search...">
         </div>
     </div>
 
     <div class="banner">
-        <div class="wrapper">
             <h1>Welcome To Three Star Media</h1>
             <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Laboriosam praesentium architecto porro nam eius recusandae dolor. Optio quas officia qui beatae veritatis eveniet quasi, cupiditate molestias blanditiis, eaque esse adipisci.</p>
             <button type="submit">Connect with us</button>
@@ -39,11 +42,10 @@
         </div>
     </div>
 
-    <!--About Me/This is where the first section of the web page will be.-->
+    <!--About Me/This is where the first section of the web page will be. Added a main and a section-->
 
     <main>
         <section>
-             <div class="wrapper">
                 <h2>About Us</h2>
                  <img src="images/about-us.jpg" alt="ping pong table">
                  <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Est sequi ullam ratione quia molestias repellat possimus ex! Impedit dolores blanditiis quam atque sint suscipit delectus error corporis. Sapiente, vitae corrupti.</p>
@@ -52,10 +54,9 @@
         </section>
     </main>
 
-    <!--This will be where the 5 articles will be placed. This is for article 1/Digital Transformations-->
+    <!--This will be where the 5 articles will be placed. This is for article 1/Digital Transformations. Added another section, a container, and an article. This will repeat 4 more times.-->
 
     <section>
-        <div class="wrapper">
             <div class="container">
         <h2>Our Services</h2>
 
@@ -101,8 +102,8 @@
 
     <!--Our Vision-->
     <section>
-        <div class="wrapper">
             <div class="banner">
+                <div class="wrapper">
                 <h2>Our Vision</h2>
                 <img src="images/vision.jpg" alt="Banner with shapes">
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum voluptatem quibusdam animi sit est cupiditate illo soluta mollitia rerum veniam excepturi, obcaecati esse voluptatibus ullam omnis consectetur. Cupiditate, assumenda ab!</p>
@@ -114,7 +115,6 @@
     <!--Our Team-->
 
     <section>
-        <div class="wrapper">
             <h2>Our Team</h2>
             
             <!--John-->
@@ -140,8 +140,6 @@
 
     <!--Connect with Us-->
     <section>
-        <div class="wrapper">
-            <form action="#" form="post">
             <h2>Contact With Us</h2>
             <h3>Send Us A message</h3>
 
@@ -155,14 +153,18 @@
             <!--Email-->
             <div>
             <label for="YourEmail">Email: </label><br>
-            <input type="Email" id="Email" Name="Email">
+            <input type="Email" id="YourEmail" Name="YourEmail">
             </div>
 
             <!--Message-->
-             <div>
-            <label for="YourMessage">Message: </label><br>
-            <input type="Message" id="Message" Name="Message">
-            </div>
+            <label for="message">Message</label><br>
+              <textarea
+                    id="message"
+                    name="message" 
+                    rows="6"
+                    placeholder="" 
+                    required class="contact-box"
+                ></textarea>
 
             <button type="send">Send</button>
 
@@ -174,7 +176,6 @@
                     <tr>
                     <th>Days</th>
                     <th>Hours</th>
-                    </tr>
                     </tr>
                 </thead>
                 <tbody>
@@ -200,6 +201,5 @@
             </footer>
     </section>
   </header>
-
 </body>
 </html>
