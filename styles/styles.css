@@ -32,3 +32,12 @@ footer, header, hgroup, menu, nav, section {
 /**********************
     TOP OF WEBSITE + SEARCH BAR
 **********************/
+
+*{
+    box-sizing: border-box;
+}
+
+body {
+      font-family: "Open Sans", sans-serif;
+      
+}
